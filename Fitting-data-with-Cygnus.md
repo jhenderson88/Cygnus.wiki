@@ -42,6 +42,8 @@ The user can define their own minimization function based on the CoulExMinFCN cl
 
 which tells the minimizer the variation to be used to determine uncertainties.
 
+Note that, in the case of symmetric uncertainties, both minimization statistics are identical.
+
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\chi^2=\sum_{n=1}^{nData}\left(\frac{Expt.-Calc.}{Uncertainty}\right)^2,
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=-Ln(L)=0.5\frac{(\hat{x}-x)^2}{(V%2BV'\cdot(x-\hat{x}))},
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=V=\sigma_-\sigma_%2B
