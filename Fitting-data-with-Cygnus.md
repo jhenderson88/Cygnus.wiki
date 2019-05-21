@@ -34,7 +34,15 @@ and
 
 ![f4]
 
+Note that this relation is (per Barlow) entirely empirical.
+
+The user can define their own minimization function based on the CoulExMinFCN class, with the operator::() function returning the value to be minimized (χ² or -Ln(L) typically). In the event that a log-likelihood minimization is to be performed, the minimizer (in the CoulExFitter class) must have the error definition redefined:
+
+`min->SetErrorDef(0.5)`
+
+which tells the minimizer the variation to be used to determine uncertainties.
+
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\chi^2=\sum_{n=1}^{nData}\left(\frac{Expt.-Calc.}{Uncertainty}\right)^2,
 [f2]: http://chart.apis.google.com/chart?cht=tx&chl=-Ln(L)=0.5\frac{(\hat{x}-x)^2}{(V%2BV'\cdot(x-\hat{x}))},
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=V=\sigma_-\sigma_%2B
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=V'=\sigma_%2B-\sigma_-
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=V'=\sigma_%2B-\sigma_-.
