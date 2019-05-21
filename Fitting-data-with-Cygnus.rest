@@ -1,1 +1,0 @@
-By default Cygnus fits experimental data by minimizing a :math:`\\chi^2` statistic:
