@@ -27,4 +27,4 @@ The user can also choose to use a log-likelihood statistic. Based on Barlow (htt
 ![f2]
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=\chi^2=\sum_{n=1}^{nData}\left(\frac{Expt.-Calc.}{Uncertainty}\right)^2,
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=Ln(L)=0.5\frac{\left(\hat{x}-x\right)^2}{V+V'\left(x-\hat{x}\right)},
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=Ln(L)=0.5\frac{\left(\hat{x}-x\right)^2}{V\+V'\left(x-\hat{x}\right)},
