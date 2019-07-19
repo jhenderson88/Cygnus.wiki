@@ -9,3 +9,7 @@ The Markov-Chain proceeds for a user-defined number of iterations, eventually co
 The full sampling of the probability distribution allows for correlations to be easily visualized, with a simple Python script (Plot2D.py) included with the example. An example correlation is shown below.
 
 ![](https://github.com/jhenderson88/Cygnus/blob/master/Images/se76_correlation.png)
+
+A full correlation plot can also be constructed in a similar manner, showing correlations between all matrix elements and scaling parameters:
+
+![](https://github.com/jhenderson88/Cygnus/blob/master/Images/correlations.png)
