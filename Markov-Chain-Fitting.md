@@ -13,3 +13,13 @@ The full sampling of the probability distribution allows for correlations to be 
 A full correlation plot can also be constructed in a similar manner, showing correlations between all matrix elements and scaling parameters:
 
 ![](https://github.com/jhenderson88/Cygnus/blob/master/Images/correlations.png)
+
+A detailed description of the Metropolis-Hastings algorithm can be found on Wikipedia (https://en.wikipedia.org/wiki/Metropolis%E2%80%93Hastings_algorithm) and elsewhere online (e.g. https://stephens999.github.io/fiveMinuteStats/MH_intro.html).
+
+The basic concept is to perform a random walk through parameter space, sampling probabilities (likelihood) at each new point and accepting or rejecting the new point accordingly. The new (proposed) point (x) is determined by a transition kernel, Q(y|x). In MCMCWalker, this kernel is simply defined as a normal distribution about the current point (x) in parameter space.
+
+The new point is then assessed against a quantity, A:
+
+![f1]
+
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=A=min(1,\frac{\pi(y}{\pi{x}).
