@@ -18,7 +18,7 @@ A detailed description of the Metropolis-Hastings algorithm can be found on Wiki
 
 The basic concept is to perform a random walk through parameter space, sampling probabilities (likelihood) at each new point and accepting or rejecting the new point accordingly. The new (proposed) point (x) is determined by a transition kernel, Q(y|x). In MCMCWalker, this kernel is simply defined as a normal distribution about the current point (x) in parameter space.
 
-The new point is then assessed against a quantity, A:
+The new point is then assessed against a quantity, _A_:
 
 ![f1]
 
