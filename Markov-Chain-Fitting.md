@@ -22,6 +22,6 @@ The new point is then assessed against a quantity, A:
 
 ![f1]
 
-A, is then compared to a random number, R, between 0 and 1. If A > R, the new point is accepted. If not, the new point is rejected and a new point is selected from the transition kernel based on the previous point.
+A, is then compared to a random number, R, between 0 and 1. If A > R, the new point is accepted. If not, the new point is rejected and a new point is selected from the transition kernel based on the previous point. The chain therefore takes a random walk through the parameter space, with a preference towards locations in the space that have a higher likelihood and, given sufficient transitions, reaches the most likely parameter combination.
 
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=A=\text{min}\left(1,\frac{\pi(y)}{\pi(x)}\right).
