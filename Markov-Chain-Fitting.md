@@ -1,0 +1,5 @@
+A simple Markov-Chain Monte Carlo fitting class (MCMCWalker) is included, along with an example (Example_Se76_Pb208_MCMC).
+
+Using the Metropolis-Hastings algorithm, the MCMC samples the entire probability distribution of the fitting parameters (matrix elements and scaling factors) based on the provided data.
+
+![](https://github.com/jhenderson88/Cygnus/blob/master/Images/se76_MCMC_evolution.png)
