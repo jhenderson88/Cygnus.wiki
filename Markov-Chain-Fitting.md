@@ -22,4 +22,4 @@ The new point is then assessed against a quantity, A:
 
 ![f1]
 
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=A=min(1,\frac{\pi(y)}{\pi{(x)} ).
+[f1]: http://chart.apis.google.com/chart?cht=tx&chl=A=min\left(1,\frac{\pi(y)}{\pi{(x)}\right).
