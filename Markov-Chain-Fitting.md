@@ -22,4 +22,6 @@ The new point is then assessed against a quantity, A:
 
 ![f1]
 
+A, is then compared to a random number, R, between 0 and 1. If A > R, the new point is accepted. If not, the new point is rejected and a new point is selected from the transition kernel based on the previous point.
+
 [f1]: http://chart.apis.google.com/chart?cht=tx&chl=A=\text{min}\left(1,\frac{\pi(y)}{\pi(x)}\right).
