@@ -4,6 +4,8 @@ Using the Metropolis-Hastings algorithm, the MCMC samples the entire probability
 
 ![](https://github.com/jhenderson88/Cygnus/blob/master/Images/se76_MCMC_evolution.png)
 
-The Markov-Chain proceeds for a user-defined number of iterations, eventually converging on a solution. Note that the kernel size (defining the step-by-step transformation) is closely related to the speed of convergence.
+The Markov-Chain proceeds for a user-defined number of iterations, eventually converging on a solution, as shown above. Note that the kernel size (defining the step-by-step transformation) is closely related to the speed of convergence.
 
-The full sampling of the probability distribution allows for correlations to be easily visualized.
+The full sampling of the probability distribution allows for correlations to be easily visualized, with a simple Python script (Plot2D.py) included with the example. An example correlation is shown below.
+
+![](https://github.com/jhenderson88/Cygnus/blob/master/Images/se76_correlation.png)
