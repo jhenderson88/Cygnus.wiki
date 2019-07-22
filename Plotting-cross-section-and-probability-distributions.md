@@ -20,3 +20,7 @@ Example outputs are shown below:
 ![Cross section distribution](https://github.com/jhenderson88/Cygnus/blob/master/Images/cs.png)
 
 ![Probability distribution](https://github.com/jhenderson88/Cygnus/blob/master/Images/prob.png)
+
+With Experiments (and ExperimentRange[s]) defined, it is also straightforward to save cross section distributions used in the integration process using the Experiments::WriteIntegralFits() function. This will save the meshpoint distributions, the interpolated distributions and the Rutherford cross section distributions for inspection. An example interpolated distribution is shown below:
+
+![](https://github.com/jhenderson88/Cygnus/blob/master/Images/cross_section_dist.png)
