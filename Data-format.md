@@ -35,6 +35,9 @@ EXPT (text: "EXPT")
 * Line 2 -> 2+nData: Index_I, Index_F, Yield, Uncertainty
 
 Index_I is initial state. Note that now, the initial state is the higher energy state.
+
 Index_F is the final state. Note that now, the final state is the lower energy state.
+
 Yield is the experimental counts.
+
 Uncertainty is the uncertainty on the experimental data.
